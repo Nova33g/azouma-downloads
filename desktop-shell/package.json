@@ -1,0 +1,6 @@
+{ "name": "azouma", "productName": "Azouma", "version": "1.0.0", "description": "Azouma restaurant desk", "author": "Azouma", "main": "main.js",
+  "devDependencies": { "electron": "^33.0.0", "electron-builder": "^25.1.8" },
+  "build": { "appId": "com.azouma.desk", "productName": "Azouma", "directories": { "output": "dist" },
+    "files": ["main.js", "offline.html", "icon.png"],
+    "win": { "target": "nsis", "icon": "icon.ico", "signAndEditExecutable": false },
+    "nsis": { "oneClick": false, "allowToChangeInstallationDirectory": true, "artifactName": "Azouma-Setup.exe" } } }

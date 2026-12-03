@@ -1,0 +1,3 @@
+{ "appId": "com.azouma.desk", "appName": "عزومة", "webDir": "www",
+  "server": { "url": "https://table-order.omommemo0.workers.dev/", "cleartext": false, "errorPath": "offline.html" },
+  "android": { "allowMixedContent": false } }
